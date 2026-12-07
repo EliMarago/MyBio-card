@@ -174,17 +174,6 @@ button:hover {
   .name {
     top: -163px;
   }
-  .target {
-    background-color: rgb(244, 137, 49);
-    color: rgb(204, 204, 204);
-  }
-  .target a {
-    color: aliceblue;
-    font-size: 18px;
-  }
-  .target:hover {
-    background-color: #6f6f6f;
-  }
   .mobile-break {
     display: block;
   }
@@ -206,25 +195,6 @@ button:hover {
   .name {
     top: -190px;
     font-size: 20px;
-  }
-  .mobile-break {
-    display: block;
-  }
-  .mobile-break::before {
-    content: "";
-  }
-}
-@media (max-width: 28em) {
-  .target {
-    background-color: #828181;
-    color: rgb(204, 204, 204);
-  }
-  .target a {
-    color: aliceblue;
-    font-size: 18px;
-  }
-  .target:hover {
-    background-color: #6f6f6f;
   }
   .mobile-break {
     display: block;
@@ -285,12 +255,12 @@ button:hover {
 }
 
 .target {
-  background-color: #fa9a50;
-  color: rgb(204, 204, 204);
+  background-color: #f48931;
 }
 .target a {
+  color: #393939;
   font-size: 15px;
 }
 .target:hover {
-  background-color: #fa9a50;
+  background-color: #da7019f8;
 }
