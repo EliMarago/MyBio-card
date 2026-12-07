@@ -285,7 +285,7 @@ button:hover {
 }
 
 .target {
-  background-color: #828181;
+  background-color: #fa9a50;
   color: rgb(204, 204, 204);
 }
 .target a {
@@ -293,5 +293,5 @@ button:hover {
   font-size: 15px;
 }
 .target:hover {
-  background-color: #6f6f6f;
+  background-color: #fa9a50;
 }
