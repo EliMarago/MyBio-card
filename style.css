@@ -262,8 +262,8 @@ button:hover {
 /*Target*/
 
 .btn-link.portfolio--btn.target::after {
-  content: "Soon";
-  background-color: #f38021;
+  content: "New";
+  background-color: #f48931;
   padding: 5px;
   margin-left: 20px;
   color: aliceblue;
