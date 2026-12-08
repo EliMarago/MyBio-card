@@ -1,98 +1,220 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./style.css" />
-    <link
-      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
-      rel="stylesheet"
-    />
-    <script
-      type="module"
-      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
-    ></script>
-    <script
-      nomodule
-      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
-    ></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <title>Profile card</title>
-  </head>
-  <body>
-    <div class="card">
-      <div class="ds-top"></div>
-      <div class="avatar-holder">
-        <img src="img/DSC_1099-2BW.jpeg" width="100px" height="100px" alt="me" />
-       
-      </div>
-      <div class="name">
-        <a href="#" target="_blank">Elisabetta👩🏻‍💻📸</a>
-        <p>Data Entry | IT Specialist <span class="mobile-break">Photo Editing | Web Developer</span></p>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Elisabetta Maragò — IT Support, Web Developer &amp; Photography. Tutti i miei link, portfolio e contatti in un unico posto." />
+  <title>Elisabetta Maragò — Bio Card</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <main class="bio-card" aria-label="Profile links">
+    <!-- Top Accent Banner -->
+    <div class="card-banner">
+      <span class="location-pill">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        Italy
+      </span>
+    </div>
+
+    <!-- Profile Header -->
+    <header class="profile">
+      <div class="avatar-ring">
+        <img src="./img/DSC_1099-2BW.jpeg" alt="Ritratto di Elisabetta Maragò" width="116" height="116"
+          class="avatar-img" />
       </div>
 
-      <div class="ds-info"></div>
-      <div class="ds-skill">
-        <h6><i class="fa fa-code" aria-hidden="true"></i></h6>
-        <div class="links">
-          <div class="bar bar-link">
-            <button class="btn-link portfolio--btn">
-              <svg
-                class="icon"
-                style="color: rgb(64, 64, 64)"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 640 512"
-              >
-                <path
-                  d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"
-                  fill="#404040"
-                ></path>
-              </svg>
-              <a href="https://elisabettaphotography.it"
-                >Portfolio Foto 📸</a
-              >
-            </button>
-          </div>
-          <div class="bar bar-link">
-            <button class="btn-link portfolio--btn target">
-              <svg
-                class="icon"
-                style="color: rgb(64, 64, 64)"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 640 512"
-              >
-                <path
-                  d="M579.8 267.7c56.5-56.5 56.5-148 0-204.5c-50-50-128.8-56.5-186.3-15.4l-1.6 1.1c-14.4 10.3-17.7 30.3-7.4 44.6s30.3 17.7 44.6 7.4l1.6-1.1c32.1-22.9 76-19.3 103.8 8.6c31.5 31.5 31.5 82.5 0 114L422.3 334.8c-31.5 31.5-82.5 31.5-114 0c-27.9-27.9-31.5-71.8-8.6-103.8l1.1-1.6c10.3-14.4 6.9-34.4-7.4-44.6s-34.4-6.9-44.6 7.4l-1.1 1.6C206.5 251.2 213 330 263 380c56.5 56.5 148 56.5 204.5 0L579.8 267.7zM60.2 244.3c-56.5 56.5-56.5 148 0 204.5c50 50 128.8 56.5 186.3 15.4l1.6-1.1c14.4-10.3 17.7-30.3 7.4-44.6s-30.3-17.7-44.6-7.4l-1.6 1.1c-32.1 22.9-76 19.3-103.8-8.6C74 372 74 321 105.5 289.5L217.7 177.2c31.5-31.5 82.5-31.5 114 0c27.9 27.9 31.5 71.8 8.6 103.9l-1.1 1.6c-10.3 14.4-6.9 34.4 7.4 44.6s34.4 6.9 44.6-7.4l1.1-1.6C433.5 260.8 427 182 377 132c-56.5-56.5-148-56.5-204.5 0L60.2 244.3z"
-                  fill="#404040"
-                ></path>
-              </svg>
-              <!-- <a href="https://elisabetta-marago-portfolio.netlify.app/"
-                >My Web Portfolio 👩🏻‍💻</a
-              > -->
-              <a href="https://personal-csvportfolio.netlify.app/">My Web Portfolio 👩🏻‍💻</a>
-            </button>
-          </div>
-          <div class="bar bar-link">
-            <button class="btn-link github--btn">
-              <ion-icon name="logo-github" class="icon"></ion-icon>
-              <a href="https://github.com/EliMarago">GitHub</a>
-            </button>
-          </div>
-          <div class="bar bar-link">
-            <button class="btn-link instagram--btn">
-              <ion-icon name="logo-instagram" class="icon"></ion-icon>
-              <a href="https://www.instagram.com/elymiele/">Instagram</a>
-            </button>
-          </div>
-          <div class="bar bar-link">
-            <a href=""></a>
-            <button class="btn-link email--btn">
-              <ion-icon name="mail-outline" class="icon"></ion-icon>
-              <a href="mailto:elisabetta98.marago@gmail.com">Email</a>
-            </button>
-          </div>
-    </div>
-  </body>
+      <h1 class="profile__name">Elisabetta Maragò</h1>
+
+      <ul class="role-tags" aria-label="Ruoli e passioni">
+        <li>IT Support</li>
+        <li>Web Developer</li>
+        <li>Photography</li>
+      </ul>
+    </header>
+
+    <!-- Links List -->
+    <nav class="links" aria-label="Link principali">
+      <a href="https://personal-cvportfolio.netlify.app/" target="_blank" rel="noopener noreferrer"
+        class="link-btn link-btn--featured">
+        <span class="link-btn__icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6" />
+            <polyline points="8 6 2 12 8 18" />
+          </svg>
+        </span>
+        <span class="link-btn__text">
+          <strong>My Web Portfolio</strong>
+          <small>IT Support, CV &amp; Progetti Web</small>
+        </span>
+        <span class="badge-new">New</span>
+        <span class="link-btn__arrow" aria-hidden="true">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" />
+          </svg>
+        </span>
+      </a>
+
+      <div class="links-grid">
+        <a href="https://elisabettaphotography.it/" target="_blank" rel="noopener noreferrer" class="link-btn">
+          <span class="link-btn__icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+              <circle cx="12" cy="13" r="3" />
+            </svg>
+          </span>
+          <span class="link-btn__text">
+            <strong>Portfolio Foto</strong>
+            <small>Scatti &amp; Fotoritocco</small>
+          </span>
+          <span class="link-btn__arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/elisabetta-maragò" target="_blank" rel="noopener noreferrer"
+          class="link-btn">
+          <span class="link-btn__icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor">
+              <path
+                d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" />
+            </svg>
+          </span>
+          <span class="link-btn__text">
+            <strong>LinkedIn</strong>
+            <small>Profilo professionale</small>
+          </span>
+          <span class="link-btn__arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </span>
+        </a>
+
+        <a href="https://github.com/EliMarago" target="_blank" rel="noopener noreferrer" class="link-btn">
+          <span class="link-btn__icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 16 16" fill="currentColor">
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
+            </svg>
+          </span>
+          <span class="link-btn__text">
+            <strong>GitHub</strong>
+            <small>@EliMarago</small>
+          </span>
+          <span class="link-btn__arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </span>
+        </a>
+
+        <a href="https://www.instagram.com/elymiele/" target="_blank" rel="noopener noreferrer" class="link-btn">
+          <span class="link-btn__icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </span>
+          <span class="link-btn__text">
+            <strong>Instagram</strong>
+            <small>@elymiele</small>
+          </span>
+          <span class="link-btn__arrow" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" />
+            </svg>
+          </span>
+        </a>
+      </div>
+
+      <div class="email-row">
+        <a href="mailto:elisabetta98.marago@gmail.com" class="link-btn link-btn--email">
+          <span class="link-btn__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </span>
+          <span class="link-btn__text">
+            <strong>Email</strong>
+            <small>elisabetta98.marago@gmail.com</small>
+          </span>
+        </a>
+        <button type="button" class="copy-btn" id="copy-email" data-email="elisabetta98.marago@gmail.com"
+          aria-label="Copia indirizzo email" title="Copia email">
+          Copia
+        </button>
+      </div>
+    </nav>
+
+    <footer class="card-footer">
+      &copy; <span id="year">2026</span> Elisabetta Maragò
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const yearEl = document.getElementById("year");
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      const copyBtn = document.getElementById("copy-email");
+      if (!copyBtn) return;
+
+      let timer;
+      copyBtn.addEventListener("click", async () => {
+        const email = copyBtn.dataset.email;
+        try {
+          await navigator.clipboard.writeText(email);
+        } catch {
+          const tmp = document.createElement("textarea");
+          tmp.value = email;
+          tmp.style.position = "absolute";
+          tmp.style.left = "-9999px";
+          document.body.appendChild(tmp);
+          tmp.select();
+          document.execCommand("copy");
+          document.body.removeChild(tmp);
+        }
+        copyBtn.textContent = "Copiata!";
+        copyBtn.classList.add("is-copied");
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          copyBtn.textContent = "Copia";
+          copyBtn.classList.remove("is-copied");
+        }, 2000);
+      });
+    })();
+  </script>
+</body>
+
 </html>
