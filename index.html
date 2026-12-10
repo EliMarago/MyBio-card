@@ -157,7 +157,7 @@
       </div>
 
       <div class="email-row">
-        <a href="mailto:elisabetta98.marago@gmail.com" class="link-btn link-btn--email">
+        <a href="mailto:elisabetta98.marago@gmail.com" class="email-main">
           <span class="link-btn__icon" aria-hidden="true">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
@@ -172,7 +172,12 @@
         </a>
         <button type="button" class="copy-btn" id="copy-email" data-email="elisabetta98.marago@gmail.com"
           aria-label="Copia indirizzo email" title="Copia email">
-          Copia
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+          </svg>
+          <span class="copy-btn__label">Copia</span>
         </button>
       </div>
     </nav>
@@ -189,6 +194,7 @@
 
       const copyBtn = document.getElementById("copy-email");
       if (!copyBtn) return;
+      const copyLabel = copyBtn.querySelector(".copy-btn__label") || copyBtn;
 
       let timer;
       copyBtn.addEventListener("click", async () => {
@@ -205,11 +211,11 @@
           document.execCommand("copy");
           document.body.removeChild(tmp);
         }
-        copyBtn.textContent = "Copiata!";
+        copyLabel.textContent = "Copiata!";
         copyBtn.classList.add("is-copied");
         clearTimeout(timer);
         timer = setTimeout(() => {
-          copyBtn.textContent = "Copia";
+          copyLabel.textContent = "Copia";
           copyBtn.classList.remove("is-copied");
         }, 2000);
       });

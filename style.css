@@ -346,29 +346,53 @@ ul {
   animation: pulseBadge 1.8s ease-in-out infinite;
 }
 
-/* Email Row with Copy Button */
+/* Unified Email Box with integrated Copy Pill */
 .email-row {
   display: flex;
-  align-items: stretch;
-  gap: 0.55rem;
-  animation: itemSlideUp 500ms var(--ease-out) 420ms both;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+  padding: 0.72rem 0.95rem;
+  border-radius: 14px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  transition:
+    transform 200ms var(--ease-out),
+    background-color 200ms var(--ease-out),
+    border-color 200ms var(--ease-out),
+    box-shadow 200ms var(--ease-out);
+  animation: itemSlideUp 500ms var(--ease-out) 330ms both;
 }
 
-.link-btn--email {
-  animation: none;
+.email-row:hover {
+  transform: translateY(-2px);
+  background-color: var(--surface-hover);
+  border-color: var(--border-orange);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.26);
+}
+
+.email-main {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
   flex: 1;
   min-width: 0;
 }
 
 .copy-btn {
-  padding: 0 0.95rem;
-  border-radius: 15px;
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.78rem;
+  border-radius: 9999px;
+  background-color: var(--orange-soft);
+  border: 1px solid rgba(244, 137, 49, 0.32);
+  font-size: 0.76rem;
   font-weight: 700;
   color: var(--orange-bright);
   white-space: nowrap;
+  flex-shrink: 0;
   transition:
     background-color 180ms var(--ease-out),
     border-color 180ms var(--ease-out),
@@ -381,7 +405,6 @@ ul {
   background-color: var(--orange);
   border-color: var(--orange);
   color: var(--text-dark);
-  transform: translateY(-2px);
 }
 
 /* ==========================================================================
@@ -502,10 +525,15 @@ ul {
     padding: 0 0.9rem 0.95rem;
   }
 
-  .link-btn {
+  .link-btn,
+  .email-row {
     padding: 0.58rem 0.78rem;
-    gap: 0.7rem;
+    gap: 0.65rem;
     border-radius: 12px;
+  }
+
+  .email-main {
+    gap: 0.7rem;
   }
 
   .link-btn__icon {
@@ -524,12 +552,13 @@ ul {
   }
 
   /* Hide secondary subtitles on compact mobile screens (keep email address visible) */
-  .link-btn:not(.link-btn--email) .link-btn__text small {
+  .link-btn .link-btn__text small {
     display: none;
   }
 
-  .link-btn--email .link-btn__text small {
-    font-size: 0.73rem;
+  .email-main .link-btn__text small {
+    font-size: 0.71rem;
+    word-break: break-all;
   }
 
   .badge-new {
@@ -538,9 +567,8 @@ ul {
   }
 
   .copy-btn {
-    padding: 0 0.78rem;
-    border-radius: 12px;
-    font-size: 0.75rem;
+    padding: 0.36rem 0.65rem;
+    font-size: 0.72rem;
   }
 
   .links-grid {
